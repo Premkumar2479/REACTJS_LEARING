@@ -4,6 +4,7 @@ import Button from "./Button"
 import Counter from "./Counter"
 import ToggleText from "./ToogleText";
 import Hero from "./component/Hero"
+import ErrorBoundary from "./component/ErrorBoundary"; 
 
 // function App() {
 
