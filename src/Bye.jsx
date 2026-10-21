@@ -12,6 +12,7 @@ function Bye(){
     return (
         <div>
             <h2>Person Details</h2>
+            <h3>List of Users</h3>
             <ul>
                 {users.map((user, index) => (
                     <li key={index}>
