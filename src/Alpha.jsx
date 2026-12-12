@@ -10,6 +10,10 @@ function Alpha() {
         <li>Feature 2</li>
         <li>Feature 3</li>
       </ul>
+      <h2>Usage:</h2>
+      <p>To use the Alpha component, simply import it and include it in your JSX code.</p>  
+      <p>Example:</p>
+      <pre><code>&lt;Alpha /&gt;</code></pre>
     </div>
   );
 }
